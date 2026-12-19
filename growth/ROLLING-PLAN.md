@@ -212,7 +212,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > One shared phone gets passed around, and an order sits unanswered while everyone is busy. Zealve Connect brings WhatsApp (rolling out), Telegram and your website chat into one shared inbox for the whole team. Everyone sees the same thread, chats get assigned to the right person, and the copilot drafts replies from your knowledge base for a person to review and send. Routine questions can be answered by AI agents when running. Nothing is stranded on one person's phone.
 >
-> Next Eid, or next Friday rush: message us on WhatsApp, or tap Message on this page and we'll show you how one inbox works.
+> Next Eid, or next Friday rush? Message us on WhatsApp, or tap Message on this page and we'll show you how one inbox works.
 
 **BN post**
 > দুপুরের মধ্যে নব্বই মেসেজ। একটা ফোন।
@@ -286,7 +286,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 > 4. Labels and assignment — every chat has one owner.
 > Selling cash on delivery? Zealve Connect detects COD replies in the message flow, so "ক্যাশ অন ডেলিভারি আছে?" doesn't get buried. Channels: WhatsApp (rolling out), Telegram and website chat.
 >
-> Tell us which step you'd set up first — message us on WhatsApp, or tap Message on this page.
+> Which step would you set up first? Message us on WhatsApp, or tap Message on this page.
 
 **BN post**
 > দুপুরের মধ্যে নব্বই মেসেজ। একটা ফোন।
@@ -360,7 +360,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > What we've built so far for Zealve Commerce (early access): a storefront with products and stock; a cart and guest checkout with cash on delivery; a stock count that goes down when an order is placed and blocks overselling; and an order status link the buyer can check without an account. That's the early-access build. Card and mobile-wallet payments, shipping rates, themes, discounts, multi-currency and Shopify import are not in it yet. We'll be straight about what's built and what isn't. Early access is not self-serve yet: we set up each store with the business.
 >
-> Tell us about your store — message us on WhatsApp, or tap Message on this page, and we'll talk about early access for your business.
+> Have a store to set up? Message us on WhatsApp, or tap Message on this page, and we'll talk about early access for your business.
 
 **BN post**
 > আপনার দোকান থাকে অন্য কারও অ্যাপে।
@@ -368,7 +368,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > Zealve Commerce (আর্লি অ্যাক্সেস)-এ এখন পর্যন্ত আমরা যা বানিয়েছি: নিজের স্টোরফ্রন্ট, প্রোডাক্ট আর স্টকসহ; কার্ট আর গেস্ট চেকআউট, ক্যাশ অন ডেলিভারিসহ; অর্ডার এলে স্টক কমে আর স্টকের বেশি বিক্রি আটকে যায়; আর ক্রেতা লগইন ছাড়াই খুলে দেখতে পারে এমন অর্ডার স্ট্যাটাস লিংক। এটাই আর্লি-অ্যাক্সেসের বিল্ড। কার্ড বা মোবাইল-ওয়ালেট পেমেন্ট, শিপিং রেট, থিম, ডিসকাউন্ট, মাল্টি-কারেন্সি বা Shopify ইমপোর্ট এখনো এতে নেই। কোনটা আছে আর কোনটা নেই, সেটা আমরা স্পষ্ট বলি। আর্লি অ্যাক্সেস এখনো সেলফ-সার্ভিস নয়: প্রতিটা স্টোর ব্যবসার সাথে মিলে আমরা সেট আপ করি।
 >
-> আপনার দোকানের কথা বলুন — WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন, আপনার ব্যবসার জন্য আর্লি অ্যাক্সেস নিয়ে কথা বলব।
+> আপনার দোকানের কথা বলুন — WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন। আপনার ব্যবসার জন্য আর্লি অ্যাক্সেস নিয়ে কথা বলব।
 
 ### 13 · Tuesday 2027-01-19 · Zealve company page · Tuesday demo/explainer slot
 - **Week theme:** 3 — Your own shop, the early-access Shopify alternative (Zealve Commerce)
@@ -414,7 +414,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > DM-এ অর্ডার নেওয়া বনাম নিজের স্টোরফ্রন্ট (আর্লি অ্যাক্সেস): DM-এ আপনাকে অ্যাড্রেস কপি করতে হয়, জিনিসটা কনফার্ম করতে হয়, আর আশা করতে হয় মেসেজটা হারিয়ে না যায়। স্টোরফ্রন্টে ক্রেতা আপনার প্রোডাক্ট আর স্টক দেখে, কার্টে রাখে, ক্যাশ অন ডেলিভারিতে চেকআউট করে, আর পায় অর্ডার স্ট্যাটাস লিংক। Zealve Commerce আর Zealve Connect আলাদা প্রোডাক্ট — Connect সামলায় WhatsApp (ধাপে ধাপে চালু হচ্ছে), Telegram আর ওয়েবসাইট চ্যাটের ইনবক্স; Commerce হলো আর্লি-অ্যাক্সেস স্টোরফ্রন্ট। Zealve Commerce আর্লি অ্যাক্সেস: সোমবারের "যা বানানো হয়েছে / যা এখনো হয়নি" তালিকায় যা আছে, শুধু সেটাই বানানো।
 >
-> আজ আপনি কীভাবে অর্ডার নেন? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন, জানান।
+> আজ আপনি কীভাবে অর্ডার নেন? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — জানান।
 
 ### 15 · Thursday 2027-01-21 · Zealve company page · Thursday behind-the-scenes
 - **Week theme:** 3 — Your own shop, the early-access Shopify alternative (Zealve Commerce)
@@ -458,7 +458,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > এক মালিক। কাউন্টারে ডেলিভারি অ্যাপের ট্যাবলেট, হাতে ফোনে চ্যাট, স্প্রেডশিটে হিসাব, আরেক ট্যাবে অ্যাড বুস্ট — কোনোটাই একে অন্যের সাথে কথা বলে না। Zealve প্রতিটা কাজের জন্য সফটওয়্যার বানায়: কাউন্টার আর অর্ডারের জন্য Z Food; কাস্টমার মেসেজের জন্য Zealve Connect; ইনভয়েস, ব্যাংক মিলিয়ে দেখা আর লাভ-ক্ষতির (P&L) হিসাবের জন্য Zealve One (ডেভেলপমেন্টে আছে); অ্যাড প্ল্যানের জন্য Ad Pilot (আর্লি অ্যাক্সেস, স্যান্ডবক্স); হোটেলের রুমের জন্য Z Hotels (ডেভেলপমেন্টে আছে); আর নিজের স্টোরফ্রন্টের জন্য Zealve Commerce (আর্লি অ্যাক্সেস)। এর মধ্যে কিছু ইতিমধ্যেই যুক্ত — যেমন Z Food-এর দিনের বিক্রি Zealve One-এর হিসাবের বইয়ে ওঠাতে পারে।
 >
-> কোন ট্যাবটা আপনার সবচেয়ে বেশি সময় খায়? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন, জানান।
+> কোন ট্যাবটা আপনার সবচেয়ে বেশি সময় খায়? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — জানান।
 
 ### 17 · Monday 2027-01-25 · Zealve company page · Monday product answer
 - **Week theme:** 4 — One owner, many tools, the combined product line
@@ -472,14 +472,14 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > Here's how the Zealve line covers one owner's work: Z Food takes the order — counter, table QR and delivery-app orders in one POS; direct ordering from the Z Food app is coming soon, with 0% commission from Zealve on direct orders. Zealve Connect keeps customer messages in one shared inbox — WhatsApp (rolling out), Telegram and website chat — with copilot drafts you review and send. Zealve One (in development) handles invoices, bank reconciliation and P&L; its approval-first copilot stages changes for a person to approve. Ad Pilot (early access, sandbox) plans campaigns, checks risky copy, and waits for your approval before any spend. Z Hotels (in development) keeps one room pool; Zealve Commerce (early access) is the storefront. Some of them already connect — for example, Z Food's day sales can post to Zealve One's books.
 >
-> Tell us which three tools you use today — message us on WhatsApp, or tap Message on this page.
+> Which three tools do you use today? Message us on WhatsApp, or tap Message on this page.
 
 **BN post**
 > তিনটা ট্যাবলেট। তিনটা লগইন। একটা অর্ডার ভুলে গেছেন।
 >
 > Zealve লাইনটা এক মালিকের কাজগুলো এভাবে সামলায়: Z Food অর্ডার নেয় — কাউন্টার, টেবিল QR আর ডেলিভারি অ্যাপের অর্ডার সব এক POS-এ; Z Food অ্যাপ থেকে সরাসরি অর্ডার শিগগিরই আসছে, সরাসরি অর্ডারে Zealve-এর কমিশন ০%। Zealve Connect কাস্টমার মেসেজ রাখে এক শেয়ার্ড ইনবক্সে — WhatsApp (ধাপে ধাপে চালু হচ্ছে), Telegram আর ওয়েবসাইট চ্যাট — কোপাইলটের খসড়া আপনি দেখে পাঠান। Zealve One (ডেভেলপমেন্টে আছে) সামলায় ইনভয়েস, ব্যাংক রিকনসিলিয়েশন আর লাভ-ক্ষতির হিসাব; এর অ্যাপ্রোভাল-ফার্স্ট কোপাইলট পরিবর্তনের খসড়া বানিয়ে মানুষের অনুমোদনের জন্য রাখে। Ad Pilot (আর্লি অ্যাক্সেস, স্যান্ডবক্স) ক্যাম্পেইন প্ল্যান করে, ঝুঁকিপূর্ণ লেখা আগে যাচাই করে, আর খরচের আগে আপনার Approve-এর জন্য অপেক্ষা করে। Z Hotels (ডেভেলপমেন্টে আছে) রাখে এক রুম পুল; Zealve Commerce (আর্লি অ্যাক্সেস) হলো স্টোরফ্রন্ট। এর মধ্যে কিছু ইতিমধ্যেই যুক্ত — যেমন Z Food-এর দিনের বিক্রি Zealve One-এর হিসাবের বইয়ে ওঠাতে পারে।
 >
-> আপনি আজ কোন তিনটা টুল ব্যবহার করেন? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন, জানান।
+> আপনি আজ কোন তিনটা টুল ব্যবহার করেন? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — জানান।
 
 ### 18 · Tuesday 2027-01-26 · Zealve company page · Tuesday demo slot
 - **Week theme:** 4 — One owner, many tools, the combined product line
@@ -491,14 +491,14 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 **EN post**
 > Sales are up. Cash is gone. Where did profit go?
 >
-> A busy month can still end with an empty account when the bank statement, invoices and till don't agree. Zealve One (in development) puts the books in one place: post an invoice, and it lands in your books; import a bank statement and match its lines; and read financial reports like P&L on one screen. An approval-first copilot stages changes for a person to approve — AI stages, you apply. Watch the one-minute walkthrough: the dashboard at a glance, an invoice landing in your books, bank lines to match, P&L on one page, and the copilot staging changes for you to apply.
+> A busy month can still end with an empty account when the bank statement, invoices and till don't agree. Zealve One (in development) puts the books in one place. Post an invoice, and it lands in your books. Import a bank statement and match its lines; read financial reports like P&L on one screen. An approval-first copilot stages changes for a person to approve — AI stages, you apply. Watch the one-minute walkthrough: the dashboard at a glance, an invoice landing in your books, bank lines to match, P&L on one page, and the copilot staging changes for you to apply.
 >
 > Want the walkthrough for your business? Message us on WhatsApp, or tap Message on this page.
 
 **BN post**
 > বিক্রি বাড়ছে। ক্যাশ কমছে। লাভটা কোথায় গেল?
 >
-> ব্যস্ত মাস শেষেও অ্যাকাউন্ট খালি থাকতে পারে, যখন ব্যাংক স্টেটমেন্ট, ইনভয়েস আর ক্যাশের হিসাব মেলে না। Zealve One (ডেভেলপমেন্টে আছে) হিসাবের বই এক জায়গায় আনে: ইনভয়েস বানান, আর পোস্ট করলে হিসাবের খাতায় বসে যায়; ব্যাংক স্টেটমেন্ট ইমপোর্ট করে লাইন মেলান; আর লাভ-ক্ষতির (P&L) মতো ফাইন্যান্সিয়াল রিপোর্ট এক স্ক্রিনে পড়ুন। অ্যাপ্রোভাল-ফার্স্ট কোপাইলট পরিবর্তনের খসড়া বানিয়ে মানুষের অনুমোদনের জন্য রাখে — এআই স্টেজ করে, আপনি অ্যাপ্লাই করেন। এক মিনিটের ওয়াকথ্রু দেখুন: ড্যাশবোর্ড এক নজরে, ইনভয়েস পোস্ট হয়ে হিসাবের খাতায় নামে, ব্যাংক লাইন মেলানো, এক পাতায় P&L, আর কোপাইলট আপনার অ্যাপ্লাই করার জন্য পরিবর্তন স্টেজ করে।
+> ব্যস্ত মাস শেষেও অ্যাকাউন্ট খালি থাকতে পারে, যখন ব্যাংক স্টেটমেন্ট, ইনভয়েস আর ক্যাশের হিসাব মেলে না। Zealve One (ডেভেলপমেন্টে আছে) হিসাবের বই এক জায়গায় আনে। ইনভয়েস বানান, আর পোস্ট করলে হিসাবের খাতায় বসে যায়। ব্যাংক স্টেটমেন্ট ইমপোর্ট করে লাইন মেলান; আর লাভ-ক্ষতির (P&L) মতো ফাইন্যান্সিয়াল রিপোর্ট এক স্ক্রিনে পড়ুন। অ্যাপ্রোভাল-ফার্স্ট কোপাইলট পরিবর্তনের খসড়া বানিয়ে মানুষের অনুমোদনের জন্য রাখে — এআই স্টেজ করে, আপনি অ্যাপ্লাই করেন। এক মিনিটের ওয়াকথ্রু দেখুন: ড্যাশবোর্ড এক নজরে, ইনভয়েস পোস্ট হয়ে হিসাবের খাতায় নামে, ব্যাংক লাইন মেলানো, এক পাতায় P&L, আর কোপাইলট আপনার অ্যাপ্লাই করার জন্য পরিবর্তন স্টেজ করে।
 >
 > আপনার ব্যবসার জন্য ওয়াকথ্রু চান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন।
 
