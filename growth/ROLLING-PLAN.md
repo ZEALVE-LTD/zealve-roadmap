@@ -1,12 +1,12 @@
 # Zealve — Rolling Organic Social Plan (Facebook / Instagram)
 
-**Prepared:** 2026-12-19 · **Status:** DRAFT — check findings from `reports/social/ROLLING-CHECK.md` (2026-12-19) applied; awaiting fresh re-check and Navid's go. Nothing has been published, scheduled or queued anywhere. Publish only on Navid's go.
+**Prepared:** 2026-12-19 · **Status:** DRAFT — check findings from the independent review (2026-12-19) applied; awaiting owner go. Nothing has been published, scheduled or queued anywhere. Publish only on Navid's go.
 
 **Pages:** Zealve company page (general / company), Z Food, Zealve Connect. Facebook + Instagram.
 **Work week:** Bangladesh, Sunday–Thursday. **Starts:** week of Sunday 2027-01-03.
 **Scope of Part B:** one post per weekday across the three pages — 4 weeks × 5 weekdays = **20 posts**, each written in English and natural Bangladeshi Bangla. Each post has a lead page; cross-posting is optional where noted. If a page later runs its own daily stream, reuse the same weekly slot grid per page and keep one theme per week.
 
-**Post shape (every post):** hook line from a real situation → product answer → CTA to message us (WhatsApp or the page Message button). Each post below also carries its story ID, research source, maturity label, visual note and hashtags.
+**Post shape (every post):** opening line from a real situation → product answer → CTA to message us (WhatsApp or the page Message button). Each post below also carries its story ID, research source, maturity label, visual note and hashtags.
 
 ---
 
@@ -16,10 +16,10 @@
 - **Part B** is the full copy for the first 4 weeks (Jan 2027): one post per weekday, EN + BN.
 - **Rolling rule:** each month, write the next four weeks in full from the theme map; use the story bank only after its fact-check flags are cleared; keep the same weekly slots and claim rules.
 - **Suggested posting time (all posts):** 12:00–14:00 or 19:00–21:00 Bangladesh time — generic best practice for a BD audience, not a product claim.
-- **CTA link convention:** every CTA is usable as-is. Where a clickable WhatsApp link is wanted, use the page's existing WhatsApp button/link (none was supplied in the briefs — do not invent a phone number). "Tap Message on this page" means the Message button on the Facebook page. On Instagram, use "message us here or use the link in bio" instead of the page Message button. Messenger/Instagram is **not** claimed as a Zealve Connect channel.
+- **CTA link convention:** every CTA works as written on Facebook. Where a clickable WhatsApp link is wanted, use the page's existing WhatsApp button/link (none was supplied in the briefs — do not invent a phone number). "Tap Message on this page" means the Message button on the Facebook page. On Instagram, swap the phrase "Message us on WhatsApp, or tap Message on this page" for "Message us on WhatsApp, or message us here (link in bio)" (Bangla: "WhatsApp-এ মেসেজ করুন, অথবা এখানেই মেসেজ করুন (লিংক বায়োতে)") because Instagram has no page Message button. Messenger/Instagram is **not** claimed as a Zealve Connect channel.
 - **Numeral style:** Bangla copy uses Bangla numerals throughout (e.g. ০%, ৯০, ২০২১); English copy uses Latin numerals (0%, 90, 2021). The brand's 0% line is written ০% in Bangla and 0% in English.
-- **Video posts:** keep the CC BY 4.0 music credit from the matching `.caption.txt` in the post text (see `promo-videos/final/INDEX.md`). Bangla captions get a native Bangla read-through before publishing (owner decision, `INDEX.md`). A Tuesday demo post is held if its mp4 and `.caption.txt` are not present in `promo-videos/final/<product>/` at publish time; use a labelled text/design card until they are.
-- **Visual rule:** no prices or amounts in any still; crop or blur them. Where a hook carries a market number, the tiny source line goes on screen as well as in the copy. The Z Food ad videos `zfood-ad-bd.mp4` and `zfood-ad-en.mp4` are not used on these pages: the BD ad shows Cash/Card/bKash/Nagad buttons and the EN ad shows taka prices. Before any demo clip or still is used, check every frame for payment buttons (Cash/Card/bKash/Nagad), prices or amounts, and for Messenger/Instagram or real OTA names where relevant; if the frames have not been checked, hold the post and use a labelled text/design card instead.
+- **Video posts:** keep the CC BY 4.0 music credit from the matching `.caption.txt` in the post text (see `promo-videos/final/INDEX.md`). Bangla captions get a native Bangla read-through (owner-designated reviewer) before publishing (owner decision, `INDEX.md`). A demo-clip post is held entirely if its mp4 and `.caption.txt` are not present in `promo-videos/final/<product>/` at publish time: do not run clip-referencing copy (posts 3, 8, 18) over a still card. Non-demo held visuals may fall back to a labelled text/design card only where the copy does not mention a clip.
+- **Visual rule:** no prices or amounts in any still; crop or blur them. Where a hook carries a market number, the tiny source line goes on screen as well as in the copy. The Z Food ad videos `zfood-ad-bd.mp4` and `zfood-ad-en.mp4` are not used on these pages: the BD ad shows Cash/Card/bKash/Nagad buttons and the EN ad shows taka prices. Before any demo clip or still is used, check every frame for payment buttons (Cash/Card/bKash/Nagad), prices or amounts, and for Messenger/Instagram or real OTA names where relevant; if the frames have not been checked, hold the post (use a labelled text/design card only where the copy does not refer to a clip).
 - **Post-copy note:** hashtags sit in the metadata below; append them at publish time so the post itself ends on the CTA.
 
 ---
@@ -52,13 +52,15 @@
 
 | Day | Slot | Job | Lead page | Copy shape | Visual / asset |
 |---|---|---|---|---|---|
-| **Sun** | Story hook | Hero post of the week; opens with the story hook line (narrowed per the v4 claim rule) and its research source | Page leading the week's theme (product page, or Zealve company page for company/Commerce/combined) | Hook → product answer → message-us CTA; EN + BN | Approved demo clip or hook still (after frame check; never the Z Food ad videos on Z Food pages); tiny source line on screen if the hook has a market number |
-| **Mon** | Product answer | Shows how the product answers the story, one capability at a time | Product page for the week (or Zealve page for Commerce/combined) | Opening line → how it works → CTA; EN + BN | Product screens / approved stills; no amounts; early-access cards labelled |
-| **Tue** | Product demo clip | Shows the product in motion | Same as week's lead page | Opening line → what to look for in the clip → CTA; EN + BN | Approved `*-demo-bd/en.mp4` after frame check; if the mp4 + `.caption.txt` are not in `promo-videos/final/<product>/` or no approved clip exists, use a labelled early-access explainer card (no fake footage) |
+| **Sun** | Story hook | Hero post of the week; opens with the story hook line (narrowed per the v4 claim rule) and its research source | Page leading the week's theme (see Page rotation below; post headings are the source of truth) | Hook → product answer → message-us CTA; EN + BN | Approved demo clip or hook still (after frame check; never the Z Food ad videos on Z Food pages); tiny source line on screen if the hook has a market number |
+| **Mon** | Product answer | Shows how the product answers the story, one capability at a time | Same as the week's lead page | Hook → how it works → CTA; EN + BN | Product screens / approved stills; no amounts; early-access cards labelled |
+| **Tue** | Product demo clip | Shows the product in motion | Same as week's lead page | Opening line → what to look for in the clip → CTA; EN + BN | Approved `*-demo-bd/en.mp4` after frame check; if the mp4 + `.caption.txt` are not in `promo-videos/final/<product>/`, hold the post (posts 3, 8, 18) or, for an explainer slot where no demo exists (post 13), use a labelled early-access card (no fake footage) |
 | **Wed** | Practical checklist / myth vs fact | Gives an owner something to do today | Product page (Connect page in Connect weeks) | Opening line → 3–4 numbered steps or myth/fact → CTA; EN + BN | 3–4 slide carousel or text card; no prices |
 | **Thu** | Behind-the-scenes / build-in-public | Builds trust: how and why we build, what "early access" means, human approval | **Zealve company page** | Opening line → build story → CTA; EN + BN | Team/design card or labelled product still; no fake screenshots |
 
-**Page rotation:** Z Food and Zealve Connect product weeks lead on their own pages (Mon–Wed) with the company page on Sun/Thu. Zealve Commerce, Z Hotels, Zealve One, Ad Pilot and the combined line lead on the Zealve company page because there is no separate page for them in this scope. Every post is mirrored on Instagram; use "link in bio" for WhatsApp there and the page DM for replies.
+**Page rotation:** The Z Food week runs Mon–Wed on the Z Food page with Sun and Thu on the Zealve company page; the Zealve Connect week leads on the Connect page Sun–Wed with Thu on the Zealve company page. Zealve Commerce, Z Hotels, Zealve One, Ad Pilot and the combined line lead on the Zealve company page because there is no separate page for them in this scope. Every post is mirrored on Instagram; use the Instagram CTA swap above (link in bio for WhatsApp; message us here for replies).
+
+**Slot exception:** post 19 (Wed 27 Jan) is a narrative explainer for Z Hotels (in development) in the Wednesday slot instead of a 3–4 step checklist.
 
 ---
 
@@ -66,19 +68,19 @@
 
 | Wk | Sun–Thu dates | Month (week starts) | Theme | Product focus & maturity | Lead page | Anchor story / research source | Slot plan & notes |
 |---|---|---|---|---|---|---|---|
-| 1 | 3–7 Jan | Jan | **Own your orders: 0% commission from Zealve** | Z Food — counter POS / aggregator hub / table QR / offline POS 🟢 shipped; Z Food customer app (direct ordering) coming soon | Z Food + Zealve | `v4-zfood` — `v4/research/zfood-and-combined.md` findings 1–2, 4 (The Business Standard, 15 Dec 2021) | Fully scripted below (posts 1–5). Tue: `zfood-demo-bd/en.mp4` only after its frame check (see Open items), else a POS walkthrough card. |
-| 2 | 10–14 Jan | Jan | **One inbox, one team** | Zealve Connect 🟢 shipped; WhatsApp (rolling out), Telegram, website chat | Connect + Zealve | `v4-connect` — `v4/research/connect-and-hotels.md` findings 19, 21; `zfood-and-combined.md` finding 15 (TBS 2021 & 2020) | Fully scripted below (posts 6–10). Tue: `connect-demo-bd/en.mp4`. |
+| 1 | 3–7 Jan | Jan | **Own your orders: 0% commission from Zealve** | Z Food — counter POS / aggregator hub / table QR / offline POS 🟢 shipped; Z Food customer app (direct ordering) coming soon | Z Food + Zealve | `v4-zfood` — `v4/research/zfood-and-combined.md` findings 1–2, 4 (The Business Standard, 15 Dec 2021) | Fully scripted below (posts 1–5). Tue: `zfood-demo-bd/en.mp4` only after its frame check (see Open items); if missing, hold post 3. |
+| 2 | 10–14 Jan | Jan | **One inbox, one team** | Zealve Connect 🟢 shipped; WhatsApp (rolling out), Telegram, website chat | Connect + Zealve | `v4-connect` — `v4/research/connect-and-hotels.md` findings 19, 21; `zfood-and-combined.md` finding 15 (TBS 2021 & 2020) | Fully scripted below (posts 6–10). Tue: `connect-demo-bd/en.mp4` after frame check; if missing, hold post 8. |
 | 3 | 17–21 Jan | Jan | **Your own shop — the early-access Shopify alternative** | Zealve Commerce 🟡 early access | Zealve | `v4-commerce` — `v4/research/commerce-one-adpilot.md` findings 1–3 (TBS 27 Jul 2024; Future Startup 15 Sep 2026) | Fully scripted below (posts 11–15). Tue is an early-access explainer card: no approved Commerce clip exists. |
-| 4 | 24–28 Jan | Jan | **One owner, many tools — the combined product line** | Z Food 🟢, Zealve Connect 🟢; Zealve One 🟡 in development; Z Hotels 🟡 in development; Ad Pilot 🟡 early access (sandbox); Zealve Commerce 🟡 early access | Zealve | `v4-combined` — `v4/research/zfood-and-combined.md` finding 20, §2b C5; Tue `v4-one`, Wed `v4-hotels`, Thu `v4-adpilot` | Fully scripted below (posts 16–20). Tue uses `one-demo-bd/en.mp4`; Wed/Thu use labelled demo stills/clips with the right status labels. Name only the Z Food → Zealve One books seam; no whole-line integration claim. |
+| 4 | 24–28 Jan | Jan | **One owner, many tools — the combined product line** | Z Food 🟢, Zealve Connect 🟢; Zealve One 🟡 in development; Z Hotels 🟡 in development; Ad Pilot 🟡 early access (sandbox); Zealve Commerce 🟡 early access | Zealve | `v4-combined` — `v4/research/zfood-and-combined.md` finding 20, §2b C5; Tue `v4-one`, Wed `v4-hotels`, Thu `v4-adpilot` | Fully scripted below (posts 16–20). Tue uses `one-demo-bd/en.mp4` (hold post 18 if missing); Wed/Thu visuals held until demo files/stills pass frame check, labelled with the right status labels. Name only the Z Food → Zealve One books seam; no whole-line integration claim. |
 | 5 | 31 Jan – 4 Feb | Jan (spills into Feb) | **No room sold twice** | Z Hotels 🟡 in development | Zealve | `v4-hotels` — `v4/research/connect-and-hotels.md` findings 4, 5, 14 | Sun story hook; Mon one-room-pool / oversell-guard answer; Tue `hotels-demo-*` labelled "in development" (check no real OTA names/logos in frames); Wed manual-calendar vs one-room-pool checklist; Thu BTS. Do not use the "guest never came" no-show story until fact-checked; no booking-engine or commission-saving claim. |
 | 6 | 7–11 Feb | Feb | **Where did the profit go?** | Zealve One 🟡 in development | Zealve | `v4-one` — `v4/research/commerce-one-adpilot.md` §2 One stories O6 (findings 16, 18) | Sun story hook; Mon bank reconciliation + P&L answer; Tue `one-demo-bd/en.mp4`; Wed month-end checklist; Thu approval-first copilot BTS. No VAT/Mushak/payroll/Bangla-UI claims. |
 | 7 | 14–18 Feb | Feb | **Nothing spends without your yes** | Ad Pilot 🟡 early access (sandbox, demo data) | Zealve | `v4-adpilot` — `v4/research/commerce-one-adpilot.md` findings 11–12, story A1 | Sun story hook; Mon plan → pre-check → Approve → monthly cap; Tue `adpilot-demo-*` labelled "early access · sandbox · demo data"; Wed "before you boost" checklist; Thu BTS. No live ad-account/platform/spend claim. "Ad rejected. Same picture. Third time." remains bank-only until fact-checked (no approval-rate promise). |
 | 8 | 21–25 Feb | Feb | **Every order, one board** | Z Food 🟢 shipped (counter POS, aggregator hub, table QR, offline POS); Z Food customer app (direct ordering) coming soon | Z Food + Zealve | `v4-zfood` + `v4-combined` — `zfood-and-combined.md` findings 1–2, 4, 20 | Focus aggregator hub + table QR + offline POS; reuse `zfood-demo-*` after its frame check; Wed one-queue checklist; Thu offline POS BTS. Story-bank "When the internet dies, so does the bill" only after confirming offline billing + order-sync wording against `facts/z-food.md`; no power-cut claim. |
-| 9 | 28 Feb – 4 Mar | Feb (spills into Mar) | **Reply faster, in one place** | Zealve Connect 🟢 shipped; WhatsApp (rolling out), Telegram, website chat | Connect | `v4-connect` — `connect-and-hotels.md` findings 19, 21; `zfood-and-combined.md` finding 15 | Focus website chat widget + CSAT, Telegram, WhatsApp (rolling out), COD reply detection, SLA/working hours, macros/labels. Tue `connect-ad-*` or `connect-demo-*`. No mobile-app claim. The "Tk20 earphones" story bank is not usable (price in hook; needs fact check). |
-| 10 | 7–11 Mar | Mar | **From DM to checkout** | Zealve Commerce 🟡 early access | Zealve | `v4-commerce` — `commerce-one-adpilot.md` findings 1–3 | Focus DM-to-order vs own storefront; Tue early-access explainer cards (no Commerce clip exists); Wed checklist; Thu "what early access means" BTS. Keep every Commerce limit from the guardrails. "Free delivery… Tk 150 more" story bank is not usable (needs fact check; contains a price). |
-| 11 | 14–18 Mar | Mar | **The whole business, one line** | Combined line: Z Food 🟢, Zealve Connect 🟢; Zealve One 🟡 in development; Z Hotels 🟡 in development; Ad Pilot 🟡 early access (sandbox); Zealve Commerce 🟡 early access | Zealve | `v4-combined` — `zfood-and-combined.md` §2b; long-form "Zealve Quest" (`STORIES.md`) | Plan Zealve Quest (EN first, then BD) only after the engine additions and Commerce captures are finished and independently checked; label early-access islands. No one-login or shared-customer-record claim. Z Food day sales → Zealve One's books is the only combined seam claimed. |
+| 9 | 28 Feb – 4 Mar | Feb (spills into Mar) | **One place for every reply** | Zealve Connect 🟢 shipped; WhatsApp (rolling out), Telegram, website chat | Connect | `v4-connect` — `connect-and-hotels.md` findings 19, 21; `zfood-and-combined.md` finding 15 | Focus website chat widget + CSAT, Telegram, WhatsApp (rolling out), COD reply detection, working hours, macros/labels. Tue `connect-demo-*` after its frame check (the ad clip is not a demo). No mobile-app claim. The "Tk20 earphones" story bank is not usable (price in hook; needs fact check). |
+| 10 | 7–11 Mar | Mar | **DM orders vs your own shop** | Zealve Commerce 🟡 early access | Zealve | `v4-commerce` — `commerce-one-adpilot.md` findings 1–3 | Focus DM-to-order vs own storefront (separate products; no Connect→Commerce integration). Tue early-access explainer cards (no Commerce clip exists); Wed checklist; Thu "what early access means" BTS. Keep every Commerce limit from the guardrails. "Free delivery… Tk 150 more" story bank is not usable (needs fact check; contains a price). |
+| 11 | 14–18 Mar | Mar | **The whole business, one line** | Combined line: Z Food 🟢, Zealve Connect 🟢; Zealve One 🟡 in development; Z Hotels 🟡 in development; Ad Pilot 🟡 early access (sandbox); Zealve Commerce 🟡 early access | Zealve | `v4-combined` — `zfood-and-combined.md` §2b; long-form "Zealve Quest" (`STORIES.md`) | Plan Zealve Quest (EN first, then BD) only after the engine additions and Commerce captures are finished and independently checked; label early-access islands. No one-login or shared-customer-record claim. Z Food day sales → Zealve One's books is the only combined seam named in these posts. |
 | 12 | 21–25 Mar | Mar | **The counter stays up** | Z Food 🟢 shipped (offline-first POS, recipe-level inventory, owner reports); Z Food customer app coming soon | Z Food + Zealve | `v4-zfood` — `zfood-and-combined.md` finding 13 (weak, source unclear) + `facts/z-food.md` offline POS rows | Focus offline-first POS (keeps selling, syncs later), recipe-level inventory, owner reports. Tue `zfood-demo-*` after its frame check; Wed checklist; Thu BTS. Do not use load-shedding or power-cut claims; no Tk figures from finding 13. |
-| 13 | 28 Mar – 1 Apr | Mar (Thu falls in Apr) | **Built in Dhaka — the people behind the line** | All products with labels: Z Food 🟢; Zealve Connect 🟢 (WhatsApp rolling out); Z Hotels & Zealve One 🟡 in development; Ad Pilot & Zealve Commerce 🟡 early access; Z Food customer app coming soon | Zealve | Company film (`promo-videos/final/company/company-film-bd/en.mp4`) + `STORIES.md` story bank | Team/BTS week; rotate the product family with correct labels; recap + message-us CTA. No app-platform claims. Check film wording after the Round 4 fixes before publishing. |
+| 13 | 28 Mar – 1 Apr | Mar (Thu falls in Apr) | **Built in Dhaka — the people behind the line** | All products with labels: Z Food 🟢; Zealve Connect 🟢 (WhatsApp rolling out); Z Hotels & Zealve One 🟡 in development; Ad Pilot & Zealve Commerce 🟡 early access; Z Food customer app coming soon | Zealve | Company film (`promo-videos/final/company/company-film-bd.mp4`, `company-film-en.mp4`) + `STORIES.md` story bank | Team/BTS week; rotate the product family with correct labels; recap + message-us CTA. No app-platform claims. Check film wording after the Round 4 fixes before publishing. |
 
 **Monthly arcs:** January = own the basics (orders, inbox, your own shop, the combined line, one more product in development). February = money and answers (Z Hotels, Zealve One, Ad Pilot, Z Food, Zealve Connect). March = control and build (Commerce early access, combined line, offline counter, company/BTS).
 
@@ -138,7 +140,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Week theme:** 1 — Own your orders (Z Food)
 - **Story ID:** `v4-zfood` · **Research source:** `promo-videos/v4/research/zfood-and-combined.md` findings 1–2, 4
 - **Maturity / labels:** Z Food 🟢 shipped features (counter POS, table QR, offline POS, inventory, day summary); customer app (direct ordering) coming soon; 0% commission from Zealve on direct orders; cash only.
-- **Visual:** HOLD the clip until `promo-videos/final/z-food/zfood-demo-bd.mp4` / `zfood-demo-en.mp4` and their `.caption.txt` files are present and every frame is checked for payment buttons or taka amounts; until then use a labelled POS walkthrough card. Keep the tiny source line on screen and copy the caption's music credit at publish time.
+- **Visual:** HOLD the post until `promo-videos/final/z-food/zfood-demo-bd.mp4` / `zfood-demo-en.mp4` and their `.caption.txt` files are present and every frame is checked for payment buttons or taka amounts; do not publish the clip-referencing copy over a still card. Keep the tiny source line on screen and copy the caption's music credit at publish time.
 - **Hashtags:** #ZFood #RestaurantPOS #ZFoodDemo #DhakaRestaurants #RestaurantTech
 
 **EN post**
@@ -185,32 +187,32 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 ### 5 · Thursday 2027-01-07 · Zealve company page · Thursday behind-the-scenes
 - **Week theme:** 1 — Own your orders (Z Food)
 - **Story ID:** `v4-zfood` · **Research source:** `promo-videos/v4/research/zfood-and-combined.md` findings 1–2, 4; `promo-videos/pitch-2026-12/facts/z-food.md` offline POS rows
-- **Maturity / labels:** Z Food counter POS (offline-first) and table QR 🟢 shipped; Z Food customer app (direct ordering) coming soon; 0% commission from Zealve on direct orders; other products labelled: Z Hotels & Zealve One 🟡 in development, Ad Pilot & Zealve Commerce 🟡 early access.
+- **Maturity / labels:** Z Food counter POS (offline-first) and table QR 🟢 shipped; Z Food customer app (direct ordering) coming soon; 0% commission from Zealve on direct orders; Zealve Connect 🟢 shipped (WhatsApp rolling out); other products labelled: Z Hotels & Zealve One 🟡 in development, Ad Pilot & Zealve Commerce 🟡 early access.
 - **Visual:** brand/BTS card with `07-offline-degraded-dark.png` (offline POS state) or a team/design still; no amounts.
 - **Hashtags:** #Zealve #ZFood #MadeInBangladesh #RestaurantTech #BuildInPublic
 
 **EN post**
 > How Z Food is built around direct orders. The counter POS is built to keep selling when the internet drops and syncs later; guests can scan a table QR to order from where they sit; delivery-app orders land on the same POS; and direct orders from the Z Food app (coming soon) carry 0% commission from Zealve — not a promotion, the product. We're building the rest of the Zealve line for the same owner: Zealve Connect for customer messages, plus Z Hotels and Zealve One (in development), Ad Pilot (early access, sandbox) and Zealve Commerce (early access).
 >
-> Curious how the build is going? Message us on WhatsApp, or tap Message on this page — we answer owners' questions directly.
+> Curious how the build is going? Message us on WhatsApp, or tap Message on this page — we read every message.
 
 **BN post**
 > Z Food সরাসরি অর্ডারের চারপাশে কীভাবে বানানো। কাউন্টার POS বানানো হয়েছে যাতে ইন্টারনেট চলে গেলেও বিক্রি চালু থাকে আর পরে সিঙ্ক হয়; কাস্টমার টেবিলে QR স্ক্যান করে বসার জায়গা থেকেই অর্ডার দিতে পারে; ডেলিভারি অ্যাপের অর্ডার পড়ে একই POS-এ; আর Z Food অ্যাপ (শিগগিরই আসছে) থেকে সরাসরি অর্ডারে Zealve-এর কমিশন ০% — এটা কোনো অফার নয়, এটাই প্রোডাক্ট। একই মালিকের জন্য আমরা Zealve-এর বাকি লাইনও বানাচ্ছি: কাস্টমার মেসেজের জন্য Zealve Connect, আর Z Hotels ও Zealve One (ডেভেলপমেন্টে আছে), Ad Pilot (আর্লি অ্যাক্সেস, স্যান্ডবক্স) আর Zealve Commerce (আর্লি অ্যাক্সেস)।
 >
-> বিল্ডটা কেমন চলছে জানতে চান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — মালিকদের প্রশ্নের উত্তর আমরা সরাসরি দিই।
+> বিল্ডটা কেমন চলছে জানতে চান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — আমরা প্রতিটা মেসেজ পড়ি।
 
 ### 6 · Sunday 2027-01-10 · Zealve Connect page · Sunday story hook
 - **Week theme:** 2 — One inbox, one team (Zealve Connect)
 - **Story ID:** `v4-connect` · **Research source:** `promo-videos/v4/research/connect-and-hotels.md` findings 19, 21; `zfood-and-combined.md` finding 15 (The Business Standard, 27 Jun 2021, 90 messages by lunch; 9 Jul 2020, Eid rush)
 - **Maturity / labels:** Zealve Connect 🟢 shipped; channels WhatsApp (rolling out), Telegram, website chat only; AI drafts, a person sends.
-- **Visual:** `promo-videos/final/zealve-connect/connect-ad-bd.mp4` / `connect-ad-en.mp4` or the "47 unread chats at 11 PM" still; tiny source line on screen; show only WhatsApp (rolling out), Telegram, website chat badges.
+- **Visual:** HOLD `promo-videos/final/zealve-connect/connect-ad-bd.mp4` / `connect-ad-en.mp4` until the file is present and frame-checked; the fallback "47 unread chats at 11 PM" still is safe if checked for no amounts/Messenger badges. Tiny source line on screen; show only WhatsApp (rolling out), Telegram, website chat badges.
 - **Hashtags:** #ZealveConnect #OneInbox #CustomerMessaging #SmallBusinessBD #BusinessBangladesh
 
 **EN post**
 > Ninety messages by lunch. One phone.
 > Source: The Business Standard, 2021 (90 messages by lunch); 2020 (Eid rush complaints).
 >
-> One shared phone gets passed around, and an order sits unanswered while everyone is busy. Zealve Connect brings WhatsApp (rolling out), Telegram and your website chat into one shared inbox for the whole team. Everyone sees the same thread, chats get assigned to the right person, and the copilot drafts replies from your knowledge base for a person to review and send. Routine questions can be answered by AI agents when running. Nothing is stranded on one person's phone.
+> One shared phone gets passed around, and an order sits unanswered while everyone is busy. Zealve Connect brings WhatsApp (rolling out), Telegram and your website chat into one shared inbox for the whole team. Everyone sees the same thread, chats get assigned to the right person, and the copilot drafts replies from your knowledge base for a person to review and send. Routine questions can be answered by AI agents when running. Messages stay with the team, not one person's phone.
 >
 > Next Eid, or next Friday rush? Message us on WhatsApp, or tap Message on this page and we'll show you how one inbox works.
 
@@ -218,7 +220,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 > দুপুরের মধ্যে নব্বই মেসেজ। একটা ফোন।
 > সূত্র: দ্য বিজনেস স্ট্যান্ডার্ড, ২০২১ (দুপুরের মধ্যে ৯০ মেসেজ); ২০২০ (ঈদের ভিড়ে অভিযোগ)।
 >
-> একটা ফোন হাতে হাতে ঘোরে, আর ব্যস্ততার মধ্যে একটা অর্ডার পড়ে থাকে উত্তর ছাড়া। Zealve Connect WhatsApp (ধাপে ধাপে চালু হচ্ছে), Telegram আর আপনার ওয়েবসাইট চ্যাটকে এনে দেয় এক শেয়ার্ড ইনবক্সে — পুরো টিমের জন্য। সবাই একই কথাবার্তা দেখে, চ্যাট সঠিক মানুষের কাছে যায়, আর কোপাইলট আপনার নলেজ বেস থেকে রিপ্লাইয়ের খসড়া বানায় — একজন মানুষ দেখে পাঠান। চালু থাকলে AI এজেন্ট রুটিন প্রশ্নের উত্তরও দিতে পারে। কোনো মেসেজ আর একজনের ফোনে আটকে থাকে না।
+> একটা ফোন হাতে হাতে ঘোরে, আর ব্যস্ততার মধ্যে একটা অর্ডার পড়ে থাকে উত্তর ছাড়া। Zealve Connect WhatsApp (ধাপে ধাপে চালু হচ্ছে), Telegram আর আপনার ওয়েবসাইট চ্যাটকে এনে দেয় এক শেয়ার্ড ইনবক্সে — পুরো টিমের জন্য। সবাই একই কথাবার্তা দেখে, চ্যাট সঠিক মানুষের কাছে যায়, আর কোপাইলট আপনার নলেজ বেস থেকে রিপ্লাইয়ের খসড়া বানায় — একজন মানুষ দেখে পাঠান। চালু থাকলে AI এজেন্ট রুটিন প্রশ্নের উত্তরও দিতে পারে। মেসেজ থাকে পুরো টিমের কাছে, একজনের ফোনে নয়।
 >
 > পরের ঈদে, বা পরের শুক্রবারের ভিড়ে: WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — আমরা দেখাব এক ইনবক্স কীভাবে চলে।
 
@@ -249,7 +251,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Week theme:** 2 — One inbox, one team (Zealve Connect)
 - **Story ID:** `v4-connect` · **Research source:** `promo-videos/v4/research/connect-and-hotels.md` findings 19, 21; `zfood-and-combined.md` finding 15
 - **Maturity / labels:** Zealve Connect 🟢 shipped; channels WhatsApp (rolling out), Telegram, website chat; AI drafts, a person sends; no mobile-app claim.
-- **Visual:** HOLD the clip until `promo-videos/final/zealve-connect/connect-demo-bd.mp4` / `connect-demo-en.mp4` and their `.caption.txt` files are present and every frame is checked (no Messenger/Instagram badges or payment buttons); until then use a labelled text card. Keep the tiny hook source line on screen and copy the caption's music credit at publish time.
+- **Visual:** HOLD the post until `promo-videos/final/zealve-connect/connect-demo-bd.mp4` / `connect-demo-en.mp4` and their `.caption.txt` files are present and every frame is checked (no Messenger/Instagram badges or payment buttons); do not publish the clip-referencing copy over a still card. Keep the tiny hook source line on screen and copy the caption's music credit at publish time.
 - **Hashtags:** #ZealveConnect #OneInbox #WebsiteChat #Telegram #BusinessBangladesh
 
 **EN post**
@@ -276,11 +278,8 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Hashtags:** #ZealveConnect #CustomerService #COD #Automation #BusinessBD
 
 **EN post**
-> Ninety messages by lunch. One phone.
-> Source: The Business Standard, 2021 (90 messages by lunch); 2020 (Eid rush complaints).
->
 > Before your next rush, set up four things in Zealve Connect:
-> 1. Greeting rule — every new chat gets an instant hello.
+> 1. Greeting rule — every new chat gets a greeting automatically.
 > 2. Away reply + working hours — late-night messages get an honest "we're back at…".
 > 3. Macros — saved replies for the questions you type every day.
 > 4. Labels and assignment — every chat has one owner.
@@ -289,11 +288,8 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 > Which step would you set up first? Message us on WhatsApp, or tap Message on this page.
 
 **BN post**
-> দুপুরের মধ্যে নব্বই মেসেজ। একটা ফোন।
-> সূত্র: দ্য বিজনেস স্ট্যান্ডার্ড, ২০২১ (দুপুরের মধ্যে ৯০ মেসেজ); ২০২০ (ঈদের ভিড়ে অভিযোগ)।
->
 > পরের ভিড়ের আগে Zealve Connect-এ চারটা জিনিস সেট করে নিন:
-> ১. গ্রিটিং রুল — নতুন চ্যাট শুরু হলেই সঙ্গে সঙ্গে হ্যালো।
+> ১. গ্রিটিং রুল — নতুন চ্যাট শুরু হলে স্বয়ংক্রিয়ভাবে হ্যালো যায়।
 > ২. অ্যাওয়ে রিপ্লাই + ওয়ার্কিং আওয়ার — রাতের মেসেজেও কাস্টমার জানবে আপনি কখন ফিরছেন।
 > ৩. ম্যাক্রো — প্রতিদিন যে প্রশ্নগুলো টাইপ করেন, তার সেভ করা উত্তর।
 > ৪. লেবেল আর অ্যাসাইনমেন্ট — প্রতিটা চ্যাট একজনের দায়িত্বে।
@@ -309,17 +305,11 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Hashtags:** #ZealveConnect #Zealve #BuildInPublic #MadeInBangladesh #CustomerMessaging
 
 **EN post**
-> Ninety messages by lunch. One phone.
-> Source: The Business Standard, 2021 (90 messages by lunch); 2020 (Eid rush complaints).
->
 > Behind the build: why a human still sends the message. Zealve Connect's copilot drafts replies from your knowledge base, and a person reviews and sends. AI agents, when running, can answer routine questions. When an AI action needs approval, it waits for you. For businesses where the first "hello" often arrives on WhatsApp: WhatsApp is rolling out, with Telegram and website chat in the same inbox.
 >
 > Want to ask how we built it? Message us on WhatsApp, or tap Message on this page — we read every message.
 
 **BN post**
-> দুপুরের মধ্যে নব্বই মেসেজ। একটা ফোন।
-> সূত্র: দ্য বিজনেস স্ট্যান্ডার্ড, ২০২১ (দুপুরের মধ্যে ৯০ মেসেজ); ২০২০ (ঈদের ভিড়ে অভিযোগ)।
->
 > বিল্ডের ভেতরের কথা: মেসেজটা এখনো মানুষই পাঠায় কেন। Zealve Connect-এর কোপাইলট আপনার নলেজ বেস থেকে রিপ্লাইয়ের খসড়া বানায়, আর একজন মানুষ সেটা দেখে পাঠান। AI এজেন্ট চালু থাকলে রুটিন প্রশ্নের উত্তর দিতে পারে। অ্যাপ্রুভাল লাগে এমন কাজে এআই আপনার জন্য অপেক্ষা করে। যেসব ব্যবসায় প্রথম "হ্যালো" প্রায়ই WhatsApp-এ আসে: WhatsApp ধাপে ধাপে চালু হচ্ছে, আর একই ইনবক্সে Telegram ও ওয়েবসাইট চ্যাট।
 >
 > বানানোর গল্প জানতে চান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — আমরা প্রতিটা মেসেজ পড়ি।
@@ -401,17 +391,11 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Hashtags:** #ZealveCommerce #EarlyAccess #ZealveConnect #OnlineSellingBD #SmallBusinessBD
 
 **EN post**
-> Your shop lives on someone else's app.
-> Source: The Business Standard, 2024; Future Startup, 2026.
->
 > DM-to-order vs your own storefront (early access): in DMs you copy the address, confirm the item, and hope the message doesn't get lost. In a storefront the buyer sees your products and stock, puts them in a cart, checks out with cash on delivery, and gets an order status link. Zealve Commerce and Zealve Connect are separate products — Connect handles WhatsApp (rolling out), Telegram and website chat inbox; Commerce is the early-access storefront. Zealve Commerce early access: only what's on Monday's built / not-built list is built.
 >
 > How do you take orders today? Message us on WhatsApp, or tap Message on this page, and tell us.
 
 **BN post**
-> আপনার দোকান থাকে অন্য কারও অ্যাপে।
-> সূত্র: দ্য বিজনেস স্ট্যান্ডার্ড, ২০২৪; ফিউচার স্টার্টআপ, ২০২৬।
->
 > DM-এ অর্ডার নেওয়া বনাম নিজের স্টোরফ্রন্ট (আর্লি অ্যাক্সেস): DM-এ আপনাকে অ্যাড্রেস কপি করতে হয়, জিনিসটা কনফার্ম করতে হয়, আর আশা করতে হয় মেসেজটা হারিয়ে না যায়। স্টোরফ্রন্টে ক্রেতা আপনার প্রোডাক্ট আর স্টক দেখে, কার্টে রাখে, ক্যাশ অন ডেলিভারিতে চেকআউট করে, আর পায় অর্ডার স্ট্যাটাস লিংক। Zealve Commerce আর Zealve Connect আলাদা প্রোডাক্ট — Connect সামলায় WhatsApp (ধাপে ধাপে চালু হচ্ছে), Telegram আর ওয়েবসাইট চ্যাটের ইনবক্স; Commerce হলো আর্লি-অ্যাক্সেস স্টোরফ্রন্ট। Zealve Commerce আর্লি অ্যাক্সেস: সোমবারের "যা বানানো হয়েছে / যা এখনো হয়নি" তালিকায় যা আছে, শুধু সেটাই বানানো।
 >
 > আজ আপনি কীভাবে অর্ডার নেন? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — জানান।
@@ -424,17 +408,11 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Hashtags:** #ZealveCommerce #EarlyAccess #ShopifyAlternative #BuildInPublic #MadeInBangladesh
 
 **EN post**
-> Your shop lives on someone else's app.
-> Source: The Business Standard, 2024; Future Startup, 2026.
->
 > Behind the build: why we're making an early-access Shopify alternative, and what "early access" means. Zealve Commerce is not a finished product, so we label it early access every time. What we've built so far: your own storefront, products and stock, cart and checkout with cash on delivery, and an order status link. The full built / not-built list is in Monday's post this week; early access means nothing beyond that list is claimed. We're building it for sellers who want their own shop — not a shop that lives inside someone else's feed.
 >
 > Have a question about early access? Message us on WhatsApp, or tap Message on this page — we'll tell you exactly what's there and what isn't.
 
 **BN post**
-> আপনার দোকান থাকে অন্য কারও অ্যাপে।
-> সূত্র: দ্য বিজনেস স্ট্যান্ডার্ড, ২০২৪; ফিউচার স্টার্টআপ, ২০২৬।
->
 > বিল্ডের পেছনের কথা: আমরা কেন আর্লি-অ্যাক্সেস Shopify বিকল্প বানাচ্ছি, আর "আর্লি অ্যাক্সেস" মানে কী। Zealve Commerce এখনো শেষ প্রোডাক্ট নয়, তাই প্রতিবারই লিখি "আর্লি অ্যাক্সেস"। এখন পর্যন্ত যা বানিয়েছি: নিজের স্টোরফ্রন্ট, প্রোডাক্ট আর স্টক, ক্যাশ অন ডেলিভারিসহ কার্ট ও চেকআউট, আর অর্ডার স্ট্যাটাস লিংক। সম্পূর্ণ "যা বানানো হয়েছে / যা এখনো হয়নি" তালিকা এই সপ্তাহের সোমবারের পোস্টে; আর্লি অ্যাক্সেস মানে সেই তালিকার বাইরে কিছু দাবি করা হয় না। আমরা বানাচ্ছি তাদের জন্য, যারা নিজের দোকান চায় — অন্যের ফিডের ভেতর থাকা দোকান নয়।
 >
 > আর্লি অ্যাক্সেস নিয়ে প্রশ্ন আছে? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — কী আছে আর কী নেই, সেটা স্পষ্ট বলব।
@@ -443,7 +421,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Week theme:** 4 — One owner, many tools, the combined product line
 - **Story ID:** `v4-combined` · **Research source:** `promo-videos/v4/research/zfood-and-combined.md` finding 20 and §2b C5 ("Three tablets, three logins, one forgotten order"; vendor/case-study reports on delivery-app tablet pile-up)
 - **Maturity / labels:** Z Food 🟢 shipped; Zealve Connect 🟢 shipped (WhatsApp rolling out); Zealve One 🟡 in development; Z Hotels 🟡 in development; Ad Pilot 🟡 early access (sandbox); Zealve Commerce 🟡 early access. No one-login/shared-customer-record claim.
-- **Visual:** ecosystem/combined-line card: product tiles around the Zealve mark, each with its label; no amounts; no fake integration screen. If using a clip, `company-film-bd/en.mp4` after checking Round 4 wording.
+- **Visual:** ecosystem/combined-line card: product tiles around the Zealve mark, each with its label; no amounts; no fake integration screen. If using a clip, `promo-videos/final/company/company-film-bd.mp4` / `company-film-en.mp4` after checking Round 4 wording.
 - **Hashtags:** #Zealve #CombinedLine #ZFood #ZealveConnect #BusinessBangladesh
 
 **EN post**
@@ -485,7 +463,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 - **Week theme:** 4 — One owner, many tools, the combined product line
 - **Story ID:** `v4-one` · **Research source:** `promo-videos/v4/research/commerce-one-adpilot.md` §2 One stories O6 (findings 16, 18 — month-end close and reconciliation pain)
 - **Maturity / labels:** Zealve One 🟡 **in development**; demo clip labelled "Zealve One (in development)". No VAT/Mushak, payroll, Bangla UI or competitor-name claims.
-- **Visual:** HOLD the clip until `promo-videos/final/zealve-one/one-demo-bd.mp4` / `one-demo-en.mp4` and their `.caption.txt` files are present and every frame is checked; add "in development" label on the post and clip; copy the caption's music credit at publish time. Until then use a labelled text card.
+- **Visual:** HOLD the post until `promo-videos/final/zealve-one/one-demo-bd.mp4` / `one-demo-en.mp4` and their `.caption.txt` files are present and every frame is checked; add "in development" label on the post and clip; copy the caption's music credit at publish time. Do not publish the clip-referencing copy over a still card.
 - **Hashtags:** #ZealveOne #InDevelopment #Bookkeeping #BankReconciliation #SmallBusinessBD
 
 **EN post**
@@ -502,7 +480,7 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > আপনার ব্যবসার জন্য ওয়াকথ্রু চান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন।
 
-### 19 · Wednesday 2027-01-27 · Zealve company page · Wednesday explainer / checklist
+### 19 · Wednesday 2027-01-27 · Zealve company page · Wednesday explainer (checklist-slot exception)
 - **Week theme:** 4 — One owner, many tools, the combined product line
 - **Story ID:** `v4-hotels` · **Research source:** `promo-videos/v4/research/connect-and-hotels.md` findings 4, 5, 14 (manual calendar updates and double bookings; third-party booking not honoured)
 - **Maturity / labels:** Z Hotels 🟡 **in development**; one room pool, oversell guard, updates queued; no booking-engine claim, no commission-saving claim, no real OTA names in copy or visuals.
@@ -514,14 +492,14 @@ The Sunday and Monday posts open with the story hook line (same meaning in EN an
 >
 > A peak-season guest arrives with a confirmation — and the room was sold again on another channel while the calendar was updated by hand. Z Hotels (in development) is our channel manager and property manager: one room pool across the channels you sell on, an oversell guard that refuses the second booking when the room is already full, and rate and availability updates are queued for the channels you connect. Front desk, housekeeping and folios sit in the same system. Z Hotels is in development — we're sharing what's being built.
 >
-> Running a hotel or guesthouse? Message us on WhatsApp, or tap Message on this page — tell us how you manage rooms today and we'll share what's coming.
+> Running a hotel or guesthouse? Message us on WhatsApp, or tap Message on this page — tell us how you manage rooms today.
 
 **BN post**
 > কাগজে বুকিং কনফার্মড। মাঝরাতে ঘর নেই।
 >
 > পিক সিজনে কনফার্মেশন হাতে নিয়ে গেস্ট আসে — আর দেখা যায় অন্য চ্যানেলে ঘরটা আবার বিক্রি হয়ে গেছে, কারণ ক্যালেন্ডার হাতে আপডেট হচ্ছিল। Z Hotels (ডেভেলপমেন্টে আছে) আমাদের চ্যানেল ম্যানেজার আর প্রপার্টি ম্যানেজার: যে চ্যানেলগুলোতে আপনি বিক্রি করেন সেখানে এক রুম পুল, একটা ওভারসেল গার্ড যা ঘর ভরে গেলে দ্বিতীয় বুকিং নিতে অস্বীকার করে, আর রেট ও অ্যাভেইলেবিলিটির আপডেট যে চ্যানেলগুলোতে আপনি যুক্ত হন সেগুলোর জন্য অপেক্ষায় থাকে। ফ্রন্ট ডেস্ক, হাউসকিপিং আর ফোলিও থাকে একই সিস্টেমে। Z Hotels ডেভেলপমেন্টে আছে — যা তৈরি হচ্ছে, সেটাই বলছি।
 >
-> হোটেল বা গেস্টহাউস চালান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — আজ ঘর কীভাবে সামলান জানান, কী আসছে তা শেয়ার করব।
+> হোটেল বা গেস্টহাউস চালান? WhatsApp-এ মেসেজ করুন, অথবা এই পেজে Message-এ ট্যাপ করুন — আজ ঘর কীভাবে সামলান জানান।
 
 ### 20 · Thursday 2027-01-28 · Zealve company page · Thursday behind-the-scenes
 - **Week theme:** 4 — One owner, many tools, the combined product line
@@ -552,18 +530,18 @@ Every product or market claim used in Parts A and B, with its source. Internal f
 
 | # | Claim / wording used | Where used | Source file(s) |
 |---|---|---|---|
-| 1 | "Up to a third of every app order goes to someone else." + "restaurant owners' association, reported by The Business Standard, 2021" (competitor commission, attributed to owners with source; 2021 data; no precise current rate stated; range per the v4 claim rule, not a flat figure) | Posts 1–3 | `promo-videos/v4/research/zfood-and-combined.md` findings 1–2, 4 (The Business Standard, 15 Dec 2021, Masum Billah; BROA secretary-general Imran Hasan "up to 35–40%", pre-pandemic 20% then 30%, some up to 40%; Foodpanda MD counter-claim 25%, not used as neutral fact); `rms/docs/BUSINESS-MODEL.md` ("Restaurants report commissions of 25–40%"); `promo-videos/v4/STORIES.md` claim rules and `v4-zfood` row |
+| 1 | "Up to a third of every app order goes to someone else." + "restaurant owners' association, reported by The Business Standard, 2021" (competitor commission, attributed to owners with source; 2021 data; no precise current rate stated; range per the v4 claim rule, not a flat figure) | Posts 1–3 | `promo-videos/v4/research/zfood-and-combined.md` findings 1–2, 4 (The Business Standard, 15 Dec 2021, Masum Billah; BROA secretary-general Imran Hasan "up to 35–40%"; BROA organising secretary Syed Mohammad Andalib: pre-pandemic 20%, then 30%, some up to 40%; Foodpanda MD counter-claim 25%, not used as neutral fact); `rms/docs/BUSINESS-MODEL.md` ("Restaurants report commissions of 25–40%"); `promo-videos/v4/STORIES.md` claim rules and `v4-zfood` row |
 | 2 | 0% commission from Zealve on Z Food direct orders (০% in Bangla); "not a promotion, the product" | Posts 1–5, 16–17 | `promo-videos/v4/STORIES.md` claim rules and `v4-zfood` row; `promo-videos/pitch-2026-12/facts/z-food.md` ("Branded consumer PWA (zfood) … 0% commission direct orders"; §8 "0% commission. Ever."); `reports/social/CONTENT-CALENDAR.md` claim 1 (`rms/apps/consumer/README.md`; `CONTEXT.md` §1) |
 | 3 | Z Food counter POS, menu/modifiers, kitchen ticket, bill closing; counter keeps selling offline and syncs later; table QR order; aggregator orders + table orders in one POS; direct ordering from the Z Food app is coming soon (not shown as a live ordering page) | Posts 1–5, 16–17; Part A W1, W8, W12 | `promo-videos/pitch-2026-12/facts/z-food.md` feature rows (offline-first POS, table QR order-and-pay, aggregator hub, branded consumer PWA, KDS); `promo-videos/final/z-food/zfood-ad-en.caption.txt` (offline counter text); `promo-videos/v4/STORIES.md` claim rules; `reports/social/CONTENT-CALENDAR.md` guardrails (owner policy 2026-12-19) |
 | 4 | Z Food delivery: restaurants self-deliver and collect cash themselves; no rider-management claim | Posts 1–4 | `promo-videos/v4/STORIES.md` claim rules; `promo-videos/pitch-2026-12/facts/z-food.md` §3 (delivery status tracking; "restaurants self-deliver"; rider management NOT FOUND); `reports/social/CONTENT-CALENDAR.md` claim 3 (cash-only policy note) |
 | 5 | "Z Food customer app is coming soon" / "শিগগিরই আসছে" (presented as coming soon; no mobile-app-platform claim) | Posts 1–5; Part A W1, W8, W12, W13 | `reports/social/CONTENT-CALENDAR.md` guardrails ("Owner policy (growth-lead 2026-12-19): the Z Food customer app is presented as coming soon until its live ordering is verified in production; payments are cash only"); `promo-videos/v4/STORIES.md` claim rules (consumer PWA zfood.zealve.com, SHIPPED); `promo-videos/pitch-2026-12/facts/z-food.md` (PWA shipped; mobile app PARTIAL) |
 | 6 | Payments: cash only; cash stays direct with the restaurant; Zealve does not hold the money | Posts 1–4; Part A all Z Food rows | `reports/social/CONTENT-CALENDAR.md` guardrails and claim 3 note; `promo-videos/v4/STORIES.md` claim rules |
-| 7 | "Ninety messages by lunch. One phone." + source line "The Business Standard, 2021 (90 messages by lunch); 2020 (Eid rush complaints)" (the unsourced "three hundred" story-bank hook is not used) | Posts 6–10 | `promo-videos/v4/STORIES.md` `v4-connect` row and claim rules (market numbers from a research finding); `promo-videos/v4/research/connect-and-hotels.md` findings 19, 21 (TBS 9 Jul 2020 Eid rush; vendor claims on WhatsApp sitting on one phone); `promo-videos/v4/research/zfood-and-combined.md` finding 15 (TBS 27 Jun 2021, Atiya Rahman Pushpo, 90 messages by lunch) |
+| 7 | "Ninety messages by lunch. One phone." + source line "The Business Standard, 2021 (90 messages by lunch); 2020 (Eid rush complaints)" (the unsourced "three hundred" story-bank hook is not used) | Posts 6–8 (posts 9–10 open differently and carry no hook or source line) | `promo-videos/v4/STORIES.md` `v4-connect` row and claim rules (market numbers from a research finding); `promo-videos/v4/research/connect-and-hotels.md` findings 19, 21 (TBS 9 Jul 2020 Eid rush; vendor claims on WhatsApp sitting on one phone); `promo-videos/v4/research/zfood-and-combined.md` finding 15 (TBS 27 Jun 2021, Atiya Rahman Pushpo, 90 messages by lunch) |
 | 8 | Zealve Connect channels: WhatsApp (rolling out), Telegram, website chat only; no Messenger/Instagram claim | Posts 6–10, 14, 17; Part A W2, W9, W13 | `promo-videos/v4/STORIES.md` claim rules; `promo-videos/pitch-2026-12/facts/zealve-connect.md` §2 (WhatsApp channel SHIPPED; Telegram; widget; Facebook/Messenger/Instagram UNCLEAR — do not show); `reports/social/CONTENT-CALENDAR.md` guardrails and claim 12; `reports/social/FIX-BRIEF-2.md` / `FIX-BRIEF-6.md` ("WhatsApp (rolling out)" wording) |
-| 9 | Connect shared inbox, assignment, labels, teams, macros, greeting rule, away reply, working hours, SLA timers, website chat widget + CSAT, public help center | Posts 6–10, 14, 17 | `promo-videos/pitch-2026-12/facts/zealve-connect.md` §2 rows; `chatroom/README.md`; `reports/social/CONTENT-CALENDAR.md` claims 12–18 |
+| 9 | Connect shared inbox, assignment, labels, teams, macros, greeting rule, away reply, working hours, website chat widget + CSAT (SLA timers and public help center are not claimed in any post) | Posts 6–10, 14, 17 | `promo-videos/pitch-2026-12/facts/zealve-connect.md` §2 rows; `chatroom/README.md`; `reports/social/CONTENT-CALENDAR.md` claims 12–18 |
 | 10 | Connect copilot drafts replies from your knowledge base for a person to review and send; AI agents, when running, answer routine questions ("AI drafts, a person sends") | Posts 6–8, 10, 17 | `promo-videos/pitch-2026-12/facts/zealve-connect.md` §2, §5; `reports/social/CONTENT-CALENDAR.md` claim 14; `promo-videos/final/zealve-connect/connect-ad-en.caption.txt`; `promo-videos/final/INDEX.md` owner decisions; `promo-videos/v4/STORIES.md` `v4-connect` |
 | 11 | Connect COD reply detection ("ক্যাশ অন ডেলিভারি আছে?" not buried); "When an AI action needs approval, it waits for you." (Round 4 wording; approval-first claim narrowed, no audit-trail detail in public copy) | Posts 9–10 | `promo-videos/pitch-2026-12/facts/zealve-connect.md` §2 (COD confirmation funnel; workflows with approvals; audit log); `chatroom/README.md`; `reports/social/CONTENT-CALENDAR.md` claims 20–21; `promo-videos/story-engine/episodes/connect-demo-en/episode.js` lines 96, 99 and `connect-demo-bd/episode.js` lines 110, 113 (Round 4) |
-| 12 | "Your shop lives on someone else's app." + source line "The Business Standard, 2024 (five-day internet blackout); Future Startup, 2026 (sellers still run orders through social apps)" | Posts 11–15 | `promo-videos/v4/STORIES.md` `v4-commerce` row and claim rules; `promo-videos/v4/research/commerce-one-adpilot.md` findings 1–3 (TBS 27 Jul 2024; Future Startup 15 Sep 2026; manual order handling) |
+| 12 | "Your shop lives on someone else's app." + source line "The Business Standard, 2024 (five-day internet blackout); Future Startup, 2026 (sellers still run orders through social apps)" | Posts 11–13 | `promo-videos/v4/STORIES.md` `v4-commerce` row and claim rules; `promo-videos/v4/research/commerce-one-adpilot.md` findings 1–3 (TBS 27 Jul 2024; Future Startup 15 Sep 2026; manual order handling) |
 | 13 | Zealve Commerce is **early access** everywhere; operator-provisioned, not self-serve; "Shopify alternative" positioning only — no Shopify-compatible, Shopify-import, Bangladesh-seller or Bangla/BDT implication | Posts 11–17; Part A W3, W10, W11, W13 | Task guardrail; `promo-videos/v4/STORIES.md` claim rules and `v4-commerce` row; `promo-videos/pitch-2026-12/facts/zealve-commerce.md` §1, §3 (Shopify-shaped Admin API subset; import NOT FOUND; tenant creation operator API), §4 (storefront English-only, USD hard-coded), §8 ("Shopify-compatible — any Shopify app works" PARTIAL → say "Shopify-style admin API"; "Import your Shopify store" UNSUPPORTED; "Bangla storefront / multi-currency" UNSUPPORTED) |
 | 14 | Zealve Commerce built so far: a storefront with products and stock, cart and guest checkout with cash on delivery, stock decrement + oversell refusal, order status link by token (admin is read-only; a merchant does not list products yet); full list given once in post 12 | Posts 11–15 | `promo-videos/pitch-2026-12/facts/zealve-commerce.md` §3 rows: products/variants/collections (SHIPPED), storefront pages + guest checkout (SHIPPED minimal), order creation / stock decrement / inventory deny gate (SHIPPED), order status page by token (SHIPPED; no login), cash on delivery (SHIPPED order flow), merchant admin read-only lists (PARTIAL); §4 caveats (prod at shop.zealve.com reported serving seeded demo catalog; no live merchant storefronts reported; tenant subdomain routing UNVERIFIED; admin not exposed; do not show admin/login/tenant screens) |
 | 15 | Zealve Commerce NOT built yet: card/mobile-wallet payments, shipping rates, themes, discounts, multi-currency, Shopify import | Post 12 (full list); referred to there from posts 11, 13, 14, 15; Part A Commerce weeks | `promo-videos/pitch-2026-12/facts/zealve-commerce.md` §3 rows (real payment gateways NOT SHIPPED — checkout accepts `cod` and `test_card` test label only; shipping rates NOT SHIPPED; theme renderer NOT wired; discounts NOT SHIPPED; multi-currency NOT SHIPPED; Shopify import NOT FOUND), §8 "Claims the promo/creative team should not make yet"; `promo-videos/v4/STORIES.md` claim rules |
@@ -578,8 +556,8 @@ Every product or market claim used in Parts A and B, with its source. Internal f
 | 24 | No mobile-app-platform claim; Z Food customer app only "coming soon"; no app store, push-notification or app-platform claims | All posts; Part A | Task guardrail; `promo-videos/pitch-2026-12/facts/zealve-commerce.md` §7 (no customer mobile app; nothing on Play/App Store); `promo-videos/pitch-2026-12/facts/z-food.md` (mobile app PARTIAL); `promo-videos/pitch-2026-12/facts/zealve-connect.md` §2 (mobile app exists but not claimed in these posts per guardrail) |
 | 25 | No prices, discounts, promo offers, testimonials, customer counts or user counts; no amounts in copy | All posts and visuals | `reports/social/CONTENT-CALENDAR.md` guardrails; `reports/social/CONTENT-CALENDAR.md` "Visual sources" note (no prices or amounts in Z Food stills) |
 | 26 | Product names only in public copy; internal repo names only appear as file paths in this claims table | All public copy vs this table | `reports/social/CONTENT-CALENDAR.md` guardrails and Claims header note |
-| 27 | Source line on screen for market numbers in hooks | Posts 1–4, 6–10, 11–15 visuals; Part A | `promo-videos/v4/STORIES.md` claim rules ("Market numbers in hooks must come from a research finding and be shown with a tiny source line on screen (e.g. 'Source: The Business Standard, 2021'). Prefer ranges over exact figures.") |
-| 28 | Visual assets: Z Food demo (held for frame check; the Z Food ad videos are not used on these pages), Connect demo, Zealve One demo, Ad Pilot demo, Z Hotels demo (all demos held until mp4 + caption + frame check), company film, stills; no Commerce clip or running-Store screenshots; music credit per caption | Posts 1–20 visuals | `promo-videos/final/INDEX.md` (Ready / Demos / In progress / Music and voices; owner decisions 4-5 for the Z Food ad pay buttons/prices); `promo-videos/pitch-2026-12/facts/zealve-commerce.md` §9 (no screenshots of a running Store exist); `reports/social/CONTENT-CALENDAR.md` visual sources note; `promo-videos/story-engine/episodes/*-demo-*/episode.js` (demo content) |
+| 27 | Source line on screen for market numbers in hooks | Posts 1–3 and 6–8 (hook posts carrying a market number); posts 11–13 carry a general source line in copy; Part A | `promo-videos/v4/STORIES.md` claim rules ("Market numbers in hooks must come from a research finding and be shown with a tiny source line on screen (e.g. 'Source: The Business Standard, 2021'). Prefer ranges over exact figures.") |
+| 28 | Visual assets: Z Food demo, Connect demo, Zealve One demo, Ad Pilot demo, Z Hotels demo (all demos held until mp4 + caption + frame check); Z Food ad videos not used on these pages; Connect ad clip held until present/frame-checked; company film (held for Round 4 wording); stills under `stills/<ad-id>/`; no Commerce clip or running-Store screenshots; music credit per caption | Posts 1–20 visuals | `promo-videos/final/INDEX.md` (Ready / Demos / In progress / Music and voices; owner decisions 4-5 for the Z Food ad pay buttons/prices); `promo-videos/pitch-2026-12/facts/zealve-commerce.md` §9 (no screenshots of a running Store exist); `reports/social/CONTENT-CALENDAR.md` visual sources note; `promo-videos/story-engine/episodes/*-demo-*/episode.js` (demo content) |
 | 29 | Story-bank / later-week material is not claimed until fact-checked: Z Food offline story ("When the internet dies, so does the bill"), Z Hotels no-show, Zealve One "Three files. Three answers.", Ad Pilot "Ad rejected. Same picture. Third time.", Zealve Commerce "Free delivery… Tk 150 more", Connect "Tk 20 earphones, Tk 120 at the door" | Part A W5–W12 notes | `promo-videos/v4/STORIES.md` "Story bank for later weeks"; `promo-videos/v4/research/zfood-and-combined.md` §2 Z5, Z6 and §3; `promo-videos/v4/research/connect-and-hotels.md` §2 C4, H6; `promo-videos/v4/research/commerce-one-adpilot.md` §2 A3, Commerce C3 |
 | 30 | Zealve Quest long-form walkthrough is planned only after engine additions and Commerce captures are done and independently checked; EN first, then BD; label early-access islands | Part A W11 | `promo-videos/v4/STORIES.md` "Long-form gamified walkthrough (Addendum)"; `promo-videos/final/INDEX.md` owner decisions (nothing published without Navid's go) |
 
@@ -590,10 +568,12 @@ Every product or market claim used in Parts A and B, with its source. Internal f
 1. **Navid's go is required.** Nothing here is published, scheduled or queued.
 2. **WhatsApp link/number:** none was supplied in the briefs; copy says "message us on WhatsApp" without a number. At publish time, attach each page's existing WhatsApp link/button or set "link in bio" on Instagram. Do not invent a number.
 3. **Zealve Commerce caveats:** `facts/zealve-commerce.md` §4 reports `shop.zealve.com` running with a seeded demo catalog, **no live merchant storefronts**, admin not exposed, staff sign-in not configured, and tenant subdomain routing UNVERIFIED. Do not add a URL, domain, admin or login screen to any Commerce post; re-probe prod before anything mentions the URL. There is no approved Commerce demo clip — keep post 13 as a labelled early-access explainer card until a checked clip exists.
-4. **Bangla read-through:** per `promo-videos/final/INDEX.md` owner decision 2, every Bangla caption/video gets a native Bangla read-through before publishing. These 20 Bangla posts are written for that read; keep the meaning and labels intact if a native speaker adjusts phrasing.
+4. **Bangla read-through:** per `promo-videos/final/INDEX.md` owner decision 2, every Bangla caption/video gets a native Bangla read-through before publishing. These 20 Bangla posts are written for that read; the owner designates a native Bangla reviewer, whose sign-off is recorded before anything is scheduled; keep the meaning and labels intact if a native speaker adjusts phrasing.
 5. **Assets at publish time:** re-capture product stills from the live product; blur/crop any taka amounts; keep source lines on screen where the hook carries a market number; include the music credit for any video clip.
 6. **Story bank:** `STORIES.md` story-bank picks and any future week must clear the "needs fact check" flags before copy is written. Claim only what the facts sheets mark built/live, keep status labels every time, and put no mobile-app-platform claim in any post.
-7. **Demo clip files and frame checks (2026-12-19):** on the devbox, `promo-videos/final/` holds only the ad captions (`zfood-ad-*`, `connect-ad-*`, `one-ad-*`, `adpilot-ad-*`) and an empty `company/`; the `*-demo-*.mp4` clips and their `.caption.txt` are not present there. Every Tuesday demo post (posts 3, 8, 18, 20) and post 19's visual is therefore marked HOLD until the mp4 and caption are present and every frame is checked: no payment buttons (Cash/Card/bKash/Nagad), no prices or amounts, no Messenger/Instagram claim for Connect, no real OTA names. The Z Food ad videos `zfood-ad-bd.mp4` / `zfood-ad-en.mp4` are not used (owner decisions 4-5: BD ad shows pay buttons, EN ad shows taka prices). Until then use a labelled text/design card.
+7. **Demo clip files and frame checks (2026-12-19):** the devbox checkout of `promo-videos/final/` holds ad `.caption.txt` files (`zfood-ad-*`, `connect-ad-*`, `one-ad-*`, `adpilot-ad-*`, `hotels-ad-*`), the `stills/` folders and an empty `company/`; it does not hold any `.mp4` files (demos, ads or company film), although `INDEX.md` lists demos and the company film as "ready, 2026-12-19". Confirm the actual asset location on the publishing machine before any release. Demo-clip posts 3, 8 and 18 are held entirely until their mp4 and `.caption.txt` are present and every frame is checked (no payment buttons Cash/Card/bKash/Nagad, no prices or amounts, no Messenger/Instagram claim for Connect, no real OTA names); do not run their clip-referencing copy over a still card. Held non-demo visuals (post 19's hotels demo, post 20's Ad Pilot clip, post 6's Connect ad) fall back to a labelled text/design card only where the copy does not mention a clip. The Z Food ad videos `zfood-ad-bd.mp4` / `zfood-ad-en.mp4` are not used (owner decisions 4-5: BD ad shows pay buttons, EN ad shows taka prices).
+8. **Owner approvals to confirm before scheduling:** (a) the narrowed Connect hook "Ninety messages by lunch. One phone." (sourced from TBS 2021 finding 15; the unsourced STORIES.md story-bank hook "Eid week. Three hundred messages. One phone." is not used, and STORIES.md should be updated to match); (b) that table QR ordering stays visible as shipped while the Z Food customer app / direct ordering remains "coming soon" (per the CONTENT-CALENDAR guardrail; no card/bKash/Nagad payment is claimed); (c) the owner-designated native Bangla reviewer named in item 4.
+9. **Source-line caveat:** the Connect posts' "2020 (Eid rush complaints)" source notes TBS 2020 coverage of late parcels, lost items and unanswered customers (finding 21), not message volume; the 90-messages figure is TBS 2021 (finding 15). Keep the two dates separate if copy is adjusted.
 
 *Nothing was published or sent anywhere. This file is the only artifact.*
 
